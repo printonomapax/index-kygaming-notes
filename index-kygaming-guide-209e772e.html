@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>开元棋牌 – 站点介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5fafc;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #1e2e38;
+            padding: 0 1rem 2.5rem;
+        }
+
+        .page-wrap {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        /* 开场区域 – 温和故事感 */
+        .hero-narrative {
+            padding: 3rem 0 2rem;
+            text-align: center;
+        }
+
+        .hero-narrative .prelude {
+            font-size: 1.1rem;
+            letter-spacing: 0.06em;
+            color: #3c6e7a;
+            border-left: 4px solid #48a9b0;
+            border-right: 4px solid #48a9b0;
+            display: inline-block;
+            padding: 0 1.2rem;
+            line-height: 1.4;
+            background: rgba(72, 169, 176, 0.06);
+            border-radius: 40px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-narrative .opening {
+            font-size: 1.8rem;
+            font-weight: 400;
+            color: #16414b;
+            margin-top: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .hero-narrative .opening small {
+            display: block;
+            font-size: 1rem;
+            font-weight: 300;
+            color: #3c6e7a;
+            margin-top: 0.5rem;
+        }
+
+        /* 承接段落 – 可信说明 */
+        .intro-block {
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 1.8rem 1.8rem 2rem;
+            box-shadow: 0 8px 24px rgba(22, 65, 75, 0.06);
+            margin: 1.2rem 0 2rem;
+            border: 1px solid #d0e7eb;
+        }
+
+        .intro-block p {
+            margin-bottom: 1.25rem;
+            font-size: 1rem;
+            color: #1f3843;
+        }
+
+        .intro-block p:last-child {
+            margin-bottom: 0;
+        }
+
+        .intro-block .highlight-text {
+            background: linear-gradient(120deg, #e0f2f5 0%, #c5e8ed 100%);
+            padding: 0.1rem 0.4rem;
+            border-radius: 8px;
+            font-weight: 500;
+            color: #12434e;
+        }
+
+        /* 卡片风格特点列表 */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 2.2rem 0;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 1.3rem 1rem 1.4rem;
+            box-shadow: 0 2px 10px rgba(72, 169, 176, 0.08);
+            border: 1px solid #d8ecef;
+            transition: all 0.2s ease;
+        }
+
+        .feature-card:hover {
+            border-color: #48a9b0;
+            box-shadow: 0 6px 18px rgba(72, 169, 176, 0.12);
+            transform: translateY(-2px);
+        }
+
+        .feature-card .card-icon {
+            display: inline-block;
+            font-size: 1.6rem;
+            margin-bottom: 0.4rem;
+            line-height: 1;
+        }
+
+        .feature-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #16414b;
+            margin-bottom: 0.3rem;
+        }
+
+        .feature-card p {
+            font-size: 0.9rem;
+            color: #315c67;
+            line-height: 1.5;
+        }
+
+        /* 使用场景 – 温和提示 */
+        .scene-note {
+            background: #dff2f5;
+            border-radius: 30px;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0 1.8rem;
+            border-left: 6px solid #48a9b0;
+        }
+
+        .scene-note h4 {
+            font-weight: 500;
+            color: #12434e;
+            margin-bottom: 0.6rem;
+            font-size: 1.1rem;
+        }
+
+        .scene-note p, .scene-note li {
+            font-size: 0.95rem;
+            color: #1b4957;
+        }
+
+        .scene-note ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 0.6rem;
+        }
+
+        .scene-note li {
+            position: relative;
+            padding-left: 1.3rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .scene-note li::before {
+            content: "•";
+            color: #48a9b0;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* FAQ 摘要 – 紧凑 */
+        .faq-digest {
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.8rem 0 2rem;
+            border: 1px solid #d0e7eb;
+        }
+
+        .faq-digest h4 {
+            font-weight: 500;
+            color: #12434e;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            border-bottom: 2px dashed #c0dee4;
+            padding-bottom: 0.5rem;
+        }
+
+        .faq-item {
+            margin-bottom: 0.8rem;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 550;
+            color: #1e4a55;
+            margin-bottom: 0.1rem;
+        }
+
+        .faq-item p {
+            font-size: 0.9rem;
+            color: #2d5b67;
+            margin-left: 0.5rem;
+        }
+
+        /* 温和结尾 */
+        .gentle-closing {
+            text-align: center;
+            padding: 1.8rem 0.5rem 0.8rem;
+            border-top: 1px solid #cce2e7;
+            margin-top: 1rem;
+        }
+
+        .gentle-closing p {
+            font-size: 1rem;
+            color: #1e4a55;
+            max-width: 480px;
+            margin: 0 auto 0.5rem;
+        }
+
+        .gentle-closing .meta-note {
+            font-size: 0.8rem;
+            color: #678e99;
+            letter-spacing: 0.02em;
+        }
+
+        /* 响应式 */
+        @media (max-width: 500px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-narrative .opening {
+                font-size: 1.5rem;
+            }
+            .intro-block {
+                padding: 1.3rem;
+            }
+            .faq-digest, .scene-note {
+                padding-left: 1.2rem;
+                padding-right: 1.2rem;
+            }
+        }
+
+        /* 链接自然融入，不单独强调 */
+        a {
+            color: #1f7c88;
+            text-decoration: none;
+            border-bottom: 1px solid #aad0d7;
+            transition: border-color 0.15s;
+        }
+
+        a:hover {
+            border-bottom-color: #1f7c88;
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+    <!-- 开场短句，故事感 -->
+    <div class="hero-narrative">
+        <span class="prelude">✦ 一次了解 · 安静开场 ✦</span>
+        <div class="opening">
+            在数字棋牌的版图里<br>
+            <small>有一处被玩家渐渐熟悉的名字 —— 开元棋牌。</small>
+        </div>
+    </div>
+
+    <!-- 承接段落：站点介绍与可信说明 -->
+    <div class="intro-block">
+        <p>
+            <span class="highlight-text">开元棋牌</span> 是一个面向棋牌爱好者的线上平台，
+            最初由几位对传统棋牌有着深厚热情的开发者搭建。他们希望创造一个规则清晰、
+            氛围轻松的场所，让不同经验的人都可以找到适合自己的对局节奏。
+        </p>
+        <p>
+            站点运营至今，始终将透明与稳定放在重要位置。所有房间的计分逻辑、牌桌流程
+            均经过多次内部校验，并定期公布基本运营数据。你可以在 <a href="https://index-kygaming.com">开元棋牌</a>
+            上了解完整的游戏类型、界面预览以及社区讨论内容——所有信息都是公开且可查的。
+        </p>
+        <p>
+            为了让新手也能快速融入，平台提供了简洁的规则说明与低门槛试玩区域。
+            这里没有喧哗的诱导，只有一步步的熟悉与选择。
+        </p>
+    </div>
+
+    <!-- 特点列表 -->
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="card-icon">♟</div>
+            <h3>规则清晰</h3>
+            <p>每款游戏都有独立规则页，图文对照，减少误读与疑惑。</p>
+        </div>
+        <div class="feature-card">
+            <div class="card-icon">🀄</div>
+            <h3>种类丰富</h3>
+            <p>从经典传统项目到改良短局，覆盖多数棋牌爱好者的偏好。</p>
+        </div>
+        <div class="feature-card">
+            <div class="card-icon">🔍</div>
+            <h3>信息透明</h3>
+            <p>牌桌设置、胜率统计、房间人数均公开可见，无隐藏参数。</p>
+        </div>
+        <div class="feature-card">
+            <div class="card-icon">📱</div>
+            <h3>多端适应</h3>
+            <p>无论是手机浏览器还是平板，界面均能自动适配，操作顺手。</p>
+        </div>
+    </div>
+
+    <!-- 场景提示 -->
+    <div class="scene-note">
+        <h4>◈ 适合这样的时刻</h4>
+        <p>忙完一天后想来一局节奏不紧迫的牌局；周末约上三两好友线上切磋；
+        或是独自练习、熟悉不同玩法——开元棋牌提供了稳定而安静的环境。</p>
+        <ul>
+            <li>休闲放松，不追求速度</li>
+            <li>想了解规则后再参与</li>
+            <li>偏好清晰、无广告干扰的界面</li>
+        </ul>
+    </div>
+
+    <!-- FAQ 摘要 -->
+    <div class="faq-digest">
+        <h4>常见疑问 · 简短回答</h4>
+        <div class="faq-item">
+            <strong>Q: 开元棋牌适合完全新手吗？</strong>
+            <p>是的，多数房间设有新手标识，且规则说明十分详细。</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q: 需要注册才能查看内容？</strong>
+            <p>大部分游戏介绍、规则预览无需登录，可直接浏览。</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q: 平台对局是否有时间限制？</strong>
+            <p>不同房间可自行设定时限，也有无计时模式可选。</p>
+        </div>
+    </div>
+
+    <!-- 温和结尾 -->
+    <div class="gentle-closing">
+        <p>无论你是想找回经典棋牌的熟悉感，还是探索一些未曾试过的变体，
+        <a href="https://index-kygaming.com">开元棋牌</a> 都愿意成为那个安静而可靠的起点。</p>
+        <div class="meta-note">—— 慢慢来，享受每一局 ——</div>
+    </div>
+</div>
+</body>
+</html>
